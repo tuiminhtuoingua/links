@@ -66,30 +66,6 @@ h1 {
   line-height: 1.55;
 }
 
-.contact {
-  margin: 1.5rem 0 0;
-  color: #465d70;
-  line-height: 1.6;
-}
-
-.contact a {
-  color: #275577;
-  overflow-wrap: anywhere;
-  text-underline-offset: 0.18em;
-}
-
-.contact a:focus-visible {
-  outline: 3px solid #275577;
-  outline-offset: 3px;
-}
-
-.contact-icon {
-  width: 1.1em;
-  height: 1.1em;
-  vertical-align: -0.15em;
-  margin-inline-end: 0.2em;
-}
-
 .social-links {
   display: grid;
   gap: 0.75rem;
