@@ -46,7 +46,7 @@ h1 {
 }
 
 .handle {
-  margin: 0.6rem 0 1.75rem;
+  margin: 0.6rem 0 1rem;
   color: #465d70;
   overflow-wrap: anywhere;
 }
@@ -59,6 +59,28 @@ h1 {
   margin: 1.25rem auto 0;
   border-radius: 1rem;
   background: #ad813a;
+}
+
+.bio {
+  margin: 0 0 1.5rem;
+  line-height: 1.55;
+}
+
+.contact {
+  margin: 1.5rem 0 0;
+  color: #465d70;
+  line-height: 1.6;
+}
+
+.contact a {
+  color: #275577;
+  overflow-wrap: anywhere;
+  text-underline-offset: 0.18em;
+}
+
+.contact a:focus-visible {
+  outline: 3px solid #275577;
+  outline-offset: 3px;
 }
 
 .social-links {
