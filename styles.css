@@ -29,6 +29,15 @@ body {
   box-shadow: 0 1rem 2.5rem #172e4110;
 }
 
+.profile-photo {
+  display: block;
+  width: clamp(7rem, 23vw, 9rem);
+  height: auto;
+  margin: 0 auto 1.15rem;
+  border: 3px solid #dbeaf6;
+  border-radius: 50%;
+}
+
 h1 {
   margin: 0;
   font-size: clamp(1.85rem, 6vw, 2.75rem);
@@ -62,7 +71,6 @@ h1 {
 
 .social-links a {
   display: flex;
-  justify-content: space-between;
   align-items: center;
   gap: 0.75rem;
   min-height: 3.5rem;
@@ -74,6 +82,16 @@ h1 {
   font-weight: 650;
   text-align: left;
   text-decoration: none;
+}
+
+.social-links svg {
+  flex: 0 0 1.35rem;
+  width: 1.35rem;
+  height: 1.35rem;
+}
+
+.social-links a span {
+  margin-inline-start: auto;
 }
 
 .social-links a:hover,
